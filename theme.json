@@ -5,7 +5,7 @@
       "alignment": "left",
       "segments": [
         {
-          "background": "#7890a0",
+          "background": "#61AFEF",
           "foreground": "#ffffff",
           "leading_diamond": "\ue0b6",
           "style": "diamond",
@@ -14,7 +14,7 @@
           "type": "session"
         },
         {
-          "background": "#b07878",
+          "background": "#C678DD",
           "foreground": "#ffffff",
           "powerline_symbol": "\ue0b0",
           "options": {
@@ -25,7 +25,7 @@
           "type": "path"
         },
         {
-          "background": "#8a9868",
+          "background": "#95ffa4",
           "foreground": "#193549",
           "powerline_symbol": "\ue0b0",
           "style": "powerline",
@@ -33,7 +33,7 @@
           "type": "git"
         },
         {
-          "background": "#e08060",
+          "background": "#FF6471",
           "foreground": "#ffffff",
           "leading_diamond": "<transparent,background>\ue0b0</>",
           "style": "diamond",
